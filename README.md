@@ -6,7 +6,7 @@ cd your-repo-name
 
 # Install backend dependencies
 cd server
-npm install
+ npm install
 
 # Install frontend dependencies
 cd ../client
