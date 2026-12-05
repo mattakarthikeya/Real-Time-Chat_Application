@@ -5,7 +5,7 @@ git clone https://github.com/your-username/your-repo-name.git
 cd your-repo-name
 
 # Install backend dependencies
-cd server
+cd server  
  npm install
 
 # Install frontend dependencies
