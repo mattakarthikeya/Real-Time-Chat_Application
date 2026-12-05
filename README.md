@@ -18,4 +18,4 @@ npm start
 
 # Run frontend
 cd ../client
-npm start
+npm  start
