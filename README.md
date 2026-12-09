@@ -13,7 +13,7 @@ cd ../client
 npm install
 
 # Run backend
-cd ../server
+cd ../server 
 npm start
 
 # Run frontend
